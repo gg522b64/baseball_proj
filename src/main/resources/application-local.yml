@@ -27,3 +27,8 @@ spring:
 logging:
   level:
     org.hibernate.SQL: DEBUG
+
+app:
+  jwt:
+    # 로컬 개발용 기본 시크릿. 운영/스테이징에서는 반드시 JWT_SECRET 환경변수로 주입한다.
+    secret: ${JWT_SECRET:local-dev-only-jwt-secret-key-at-least-32-bytes}

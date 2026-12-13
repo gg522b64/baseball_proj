@@ -71,7 +71,7 @@
 ## Open Items (Phase 3~5 대상)
 
 - **업무 OPEN (`docs/decisions.md` §2)**
-  - BO-03: 좌석 일괄등록 정렬 키 충돌 시 응답 세부
+  - BO-03: 좌석 일괄등록 정렬 키·실패 응답은 이후 확정 (`requirements.md` §4.4)
   - BO-04: 카드 만료 외 고정 결제 실패 사유
 - **기술 OPEN (`docs/decisions.md` §3)**
   - TO-01 ~ TO-08: 카드 저장 방식, 멱등 키 저장/만료/복구, Outbox/Consumer 제약, Lazy+Scheduler 주기, 잠금 순서, Kafka 토픽/스키마, JWT 라이브러리, ADMIN 시드 설정 주입

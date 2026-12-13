@@ -16,6 +16,8 @@ public interface TeamRepository extends JpaRepository<Team, Long> {
 
     boolean existsByName(String name);
 
+    List<Team> findAllByOrderByIdAsc();
+
     List<Team> findAllByHomeStadiumId(Long homeStadiumId);
 
     @Lock(LockModeType.PESSIMISTIC_WRITE)

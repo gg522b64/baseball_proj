@@ -91,7 +91,7 @@ Flyway 마이그레이션은 `src/main/resources/db/migration`에 있으며, 적
 
 - [x] Phase 1 — 프로젝트 초기 생성 (단위 테스트 8건 + Testcontainers IT 2건 + Compose 인프라·Flyway·Health 검증 완료. 상세: `docs/phase1-bootstrap.md`)
 - [x] Phase 2 — ERD / DB (Flyway V2~V5 PostgreSQL 16.11 적용 검증, JPA Entity 16개·Repository, 구단·경기장·가상 좌석 90,000석 시드, 통합 테스트 24건 통과. 상세: `docs/phase2-db-schema.md`, `docs/erd.md`)
-- [ ] Phase 3 — 인증·구단·경기·좌석
+- [ ] Phase 3 — 인증·구단·경기·좌석 (3-1 인증, 3-2 구단·경기장·구역, 3-3 좌석 일괄등록 완료. 경기 등록은 이후)
 - [ ] Phase 4 — 예매·결제
 - [ ] Phase 5 — Outbox / Kafka / 환불 / 알림
 - [ ] Phase 6 — 부하 테스트 / MCP / 문서화

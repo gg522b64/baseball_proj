@@ -39,3 +39,14 @@ logging:
   level:
     root: INFO
     com.baseball.ticket: INFO
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:}
+    issuer: ${JWT_ISSUER:baseball-ticket}
+    access-token-expiration: ${JWT_ACCESS_TOKEN_EXPIRATION:PT30M}
+  admin:
+    seed:
+      enabled: ${ADMIN_SEED_ENABLED:false}
+      email: ${ADMIN_SEED_EMAIL:}
+      password: ${ADMIN_SEED_PASSWORD:}
