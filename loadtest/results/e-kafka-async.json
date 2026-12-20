@@ -1,0 +1,22 @@
+﻿{
+    "paymentsPreparedMs":  3617,
+    "catchUpMs":  5838,
+    "before":  " outbox_pending | outbox_published | notifications | refunds_requested | refunds_completed | consumed_events  ----------------+------------------+---------------+-------------------+-------------------+-----------------               0 |                0 |             0 |                 0 |                 0 |               0 (1 row) ",
+    "after":  " outbox_pending | outbox_published | notifications | refunds_requested | refunds_completed | consumed_events  ----------------+------------------+---------------+-------------------+-------------------+-----------------               0 |               50 |            50 |                 0 |                 0 |              50 (1 row) ",
+    "lag":  {
+                "value":  [
+                              {
+                                  "groupId":  "ticket-reservation-confirmed",
+                                  "topic":  "ticket.reservation-confirmed",
+                                  "partition":  0,
+                                  "committedOffset":  51,
+                                  "endOffset":  51,
+                                  "lag":  0
+                              }
+                          ],
+                "Count":  1
+            },
+    "pendingDuringOutage":  "20",
+    "recoverMs":  2256,
+    "afterRecover":  " outbox_pending | outbox_published | notifications | refunds_requested | refunds_completed | consumed_events  ----------------+------------------+---------------+-------------------+-------------------+-----------------               0 |               20 |            20 |                 0 |                 0 |              20 (1 row) "
+}

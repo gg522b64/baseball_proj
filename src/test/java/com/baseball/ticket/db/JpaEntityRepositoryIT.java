@@ -35,6 +35,9 @@ import com.baseball.ticket.notification.NotificationRepository;
 import com.baseball.ticket.outbox.ConsumedEvent;
 import com.baseball.ticket.outbox.ConsumedEventId;
 import com.baseball.ticket.outbox.ConsumedEventRepository;
+import com.baseball.ticket.outbox.FailedConsumerEvent;
+import com.baseball.ticket.outbox.FailedConsumerEventRepository;
+import com.baseball.ticket.outbox.KafkaConsumerErrorType;
 import com.baseball.ticket.outbox.OutboxEvent;
 import com.baseball.ticket.outbox.OutboxEventRepository;
 import com.baseball.ticket.outbox.OutboxPublishStatus;
@@ -118,6 +121,8 @@ class JpaEntityRepositoryIT {
     private NotificationRepository notificationRepository;
     @Autowired
     private IdempotencyKeyRepository idempotencyKeyRepository;
+    @Autowired
+    private FailedConsumerEventRepository failedConsumerEventRepository;
 
     @Test
     void seedsKboStadiumsTeamsAndHomeMappingsWithoutGames() {
@@ -295,6 +300,17 @@ class JpaEntityRepositoryIT {
         );
         Notification n1 = notificationRepository.save(new Notification(user.getId(), eventId, "예매가 확정되었습니다."));
         Notification n2 = notificationRepository.save(new Notification(user.getId(), UUID.randomUUID(), "환불이 완료되었습니다."));
+        FailedConsumerEvent failedConsumerEvent = failedConsumerEventRepository.save(new FailedConsumerEvent(
+                "ticket.reservation-confirmed",
+                0,
+                3L,
+                "reservation-confirmed-consumer",
+                eventId,
+                "{\"eventVersion\":2}",
+                KafkaConsumerErrorType.UNSUPPORTED_EVENT_VERSION,
+                "Unsupported event version: 2",
+                heldAt
+        ));
 
         entityManager.flush();
         entityManager.clear();
@@ -316,6 +332,10 @@ class JpaEntityRepositoryIT {
 
         assertThat(consumedEventRepository.findById(new ConsumedEventId("notification-consumer", eventId))).isPresent();
         assertThat(consumedEventRepository.existsByIdConsumerNameAndIdEventId("notification-consumer", eventId)).isTrue();
+        assertThat(failedConsumerEventRepository.findById(failedConsumerEvent.getId())).isPresent();
+        assertThat(failedConsumerEventRepository.findByTopicAndPartitionIdAndRecordOffset(
+                "ticket.reservation-confirmed", 0, 3L
+        )).isPresent();
         assertThat(idempotencyKeyRepository.findByIdForUpdate(idempotencyKey.getId())).isPresent();
         assertThat(paymentRepository.findByReservationId(reservation.getId())).isPresent();
         assertThat(refundRepository.findByPaymentId(payment.getId())).isPresent();

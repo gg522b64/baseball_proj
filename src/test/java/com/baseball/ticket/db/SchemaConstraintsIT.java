@@ -54,6 +54,7 @@ class SchemaConstraintsIT {
                 TRUNCATE TABLE
                     idempotency_keys,
                     notifications,
+                    failed_consumer_events,
                     consumed_events,
                     outbox_events,
                     refunds,
@@ -100,7 +101,8 @@ class SchemaConstraintsIT {
                 "outbox_events",
                 "consumed_events",
                 "notifications",
-                "idempotency_keys"
+                "idempotency_keys",
+                "failed_consumer_events"
         );
 
         assertThat(flyway.migrate().migrationsExecuted).isZero();
@@ -361,6 +363,25 @@ class SchemaConstraintsIT {
         assertThatThrownBy(() -> jdbc.update(
                 "INSERT INTO notifications (user_id, event_id, message) VALUES (?, ?, '중복 알림')", user1, event1
         )).isInstanceOf(DataIntegrityViolationException.class);
+
+        jdbc.update("""
+                INSERT INTO failed_consumer_events (
+                    topic, partition_id, record_offset, consumer_name, payload,
+                    error_type, error_reason, attempt_count, status, first_failed_at, reprocess_status
+                ) VALUES (
+                    'ticket.reservation-confirmed', 0, 7, 'reservation-confirmed-consumer', '{bad',
+                    'INVALID_ENVELOPE', 'Kafka event is not valid JSON', 1, 'RETRYING', now(), 'NONE'
+                )
+                """);
+        assertThatThrownBy(() -> jdbc.update("""
+                INSERT INTO failed_consumer_events (
+                    topic, partition_id, record_offset, consumer_name, payload,
+                    error_type, error_reason, attempt_count, status, first_failed_at, reprocess_status
+                ) VALUES (
+                    'ticket.reservation-confirmed', 0, 7, 'reservation-confirmed-consumer', '{bad',
+                    'INVALID_ENVELOPE', 'duplicate', 1, 'RETRYING', now(), 'NONE'
+                )
+                """)).isInstanceOf(DataIntegrityViolationException.class);
     }
 
     @Test

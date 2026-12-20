@@ -1,0 +1,408 @@
+{
+    "setup_data": {
+        "gameId": 1,
+        "seatIds": [
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007,
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015,
+            10016,
+            10017,
+            10018,
+            10019,
+            10020,
+            10021,
+            10022,
+            10023,
+            10024,
+            10025,
+            10026,
+            10027,
+            10028,
+            10029,
+            10030,
+            10031,
+            10032,
+            10033,
+            10034,
+            10035,
+            10036,
+            10037,
+            10038,
+            10039,
+            10040,
+            10041,
+            10042,
+            10043,
+            10044,
+            10045,
+            10046,
+            10047,
+            10048,
+            10049,
+            10050,
+            10051,
+            10052,
+            10053,
+            10054,
+            10055,
+            10056,
+            10057,
+            10058,
+            10059,
+            10060,
+            10061,
+            10062,
+            10063,
+            10064,
+            10065,
+            10066,
+            10067,
+            10068,
+            10069,
+            10070,
+            10071,
+            10072,
+            10073,
+            10074,
+            10075,
+            10076,
+            10077,
+            10078,
+            10079,
+            10080,
+            10081,
+            10082,
+            10083,
+            10084,
+            10085,
+            10086,
+            10087,
+            10088,
+            10089,
+            10090,
+            10091,
+            10092,
+            10093,
+            10094,
+            10095,
+            10096,
+            10097,
+            10098,
+            10099,
+            10100,
+            10101,
+            10102,
+            10103,
+            10104,
+            10105,
+            10106,
+            10107,
+            10108,
+            10109,
+            10110,
+            10111,
+            10112,
+            10113,
+            10114,
+            10115,
+            10116,
+            10117,
+            10118,
+            10119,
+            10120
+        ],
+        "sectionId": 11,
+        "users": [
+            {
+                "cardId": 1,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIyIiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDAxQGV4YW1wbGUuY29tIn0.4FygAwwAToOkNi3tS7CwHIqaoYsbLD7ApXR-WQYcrwM"
+            },
+            {
+                "cardId": 2,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIzIiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDAyQGV4YW1wbGUuY29tIn0.7EgVIsmN3rHkF2FmtAnjNRByXJ4gD0-DGJbsziUVGog"
+            },
+            {
+                "cardId": 3,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiI0Iiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDAzQGV4YW1wbGUuY29tIn0.0d6snD6EHkXu_pVdm44Vbib1b1hyIOJvRAENo01ojx8"
+            },
+            {
+                "cardId": 4,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiI1Iiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDA0QGV4YW1wbGUuY29tIn0.Fbg5AxjZJQ5xFTKMSS0WJvQts6fg0YnsX79jPc9jOEI"
+            },
+            {
+                "cardId": 5,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiI2Iiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDA1QGV4YW1wbGUuY29tIn0.LLb3HxhSh1y6qZAFRvdRcguZt-MfKNLNpuBP-8S6aMU"
+            },
+            {
+                "cardId": 6,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiI3Iiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDA2QGV4YW1wbGUuY29tIn0.hGomZ1-SZju-isK3BJbS1fLKl4vCi01mf7zzxBX1-XI"
+            },
+            {
+                "cardId": 7,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiI4Iiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDA3QGV4YW1wbGUuY29tIn0.wFZL27yVsKlucUddslzhLZHYRJ6FU0PgDU99xQQlgCo"
+            },
+            {
+                "cardId": 8,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiI5Iiwicm9sZSI6IlVTRVIiLCJleHAiOjE3OTc3NzM5NTQsImlhdCI6MTc5Nzc3MjE1NCwiZW1haWwiOiJsb2FkLXVzZXItMDA4QGV4YW1wbGUuY29tIn0.u8ylLseSuNPYPU1QQzG6an7Wo1li-WrKxinee7iwoRg"
+            },
+            {
+                "cardId": 9,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxMCIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAwOUBleGFtcGxlLmNvbSJ9.E3F2edEBq6sq67PvCoWezfMLO9KZP57SVewLFVc0Rck"
+            },
+            {
+                "cardId": 10,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxMSIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAxMEBleGFtcGxlLmNvbSJ9.lSD4TgEJQBhw3xYCGcAlcOoOCwQWV2wzGcB-szjPGkA"
+            },
+            {
+                "cardId": 11,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxMiIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAxMUBleGFtcGxlLmNvbSJ9.RkhkLkyOmu3tzH9ozQyCJUCAj3ZE4UUul2wq7o6KApY"
+            },
+            {
+                "cardId": 12,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxMyIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAxMkBleGFtcGxlLmNvbSJ9.zP9sCYwk9VXk4DV1V_Lc1wlq29NVVV4uaPTIlyJNb70"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxNCIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAxM0BleGFtcGxlLmNvbSJ9.gLHEuG6vjAuZ1eUDuxNxrm4WK9CRE5bgJDY-QyW3_Vw",
+                "cardId": 13
+            },
+            {
+                "cardId": 14,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxNSIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAxNEBleGFtcGxlLmNvbSJ9.gODp2aOstb33SgKbyO_vpV2-RojsIu914Tx4awC_liI"
+            },
+            {
+                "cardId": 15,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxNiIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU0LCJpYXQiOjE3OTc3NzIxNTQsImVtYWlsIjoibG9hZC11c2VyLTAxNUBleGFtcGxlLmNvbSJ9.yLpM43ZOh-OILM7Rv4B5k76MZ_KyMCIpldCZ2N_oASU"
+            },
+            {
+                "cardId": 16,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxNyIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU1LCJpYXQiOjE3OTc3NzIxNTUsImVtYWlsIjoibG9hZC11c2VyLTAxNkBleGFtcGxlLmNvbSJ9.yzQroqvWXhN-xb0OFxpHyeE7NIvPhsLYWgDZ-7BYO1Y"
+            },
+            {
+                "cardId": 17,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxOCIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU1LCJpYXQiOjE3OTc3NzIxNTUsImVtYWlsIjoibG9hZC11c2VyLTAxN0BleGFtcGxlLmNvbSJ9.KIIo5fS_sJQ_yZYkpg3sNPrKNGWzsyox5jXShMMknsg"
+            },
+            {
+                "cardId": 18,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIxOSIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU1LCJpYXQiOjE3OTc3NzIxNTUsImVtYWlsIjoibG9hZC11c2VyLTAxOEBleGFtcGxlLmNvbSJ9._mD8SKG0hVphFTUzTxD8x6y2uCF0JR1jkf0OrOZePQM"
+            },
+            {
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIyMCIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU1LCJpYXQiOjE3OTc3NzIxNTUsImVtYWlsIjoibG9hZC11c2VyLTAxOUBleGFtcGxlLmNvbSJ9.DRz4AdhPPY71KDqRVQ_awVNxh-fdwcdUP9m_scToji0",
+                "cardId": 19
+            },
+            {
+                "cardId": 20,
+                "token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJiYXNlYmFsbC10aWNrZXQiLCJzdWIiOiIyMSIsInJvbGUiOiJVU0VSIiwiZXhwIjoxNzk3NzczOTU1LCJpYXQiOjE3OTc3NzIxNTUsImVtYWlsIjoibG9hZC11c2VyLTAyMEBleGFtcGxlLmNvbSJ9.llubCOfg_hc5mQR8mXu2lqveIjy9f0pIApry8Jqo548"
+            }
+        ]
+    },
+    "root_group": {
+        "groups": {
+            "setup": {
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                    "login 200": {
+                        "path": "::setup::login 200",
+                        "id": "647055af8ffe21e58084ae4b140cdda0",
+                        "passes": 20,
+                        "fails": 0,
+                        "name": "login 200"
+                    }
+                },
+                "name": "setup"
+            }
+        },
+        "checks": {
+            "hold 201": {
+                "id": "3a05f7a58e1a62bf36c2fbe52608a9ed",
+                "passes": 20,
+                "fails": 0,
+                "name": "hold 201",
+                "path": "::hold 201"
+            },
+            "pay success": {
+                "name": "pay success",
+                "path": "::pay success",
+                "id": "93402ee62c7027e1b1fed06500de252b",
+                "passes": 20,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "metrics": {
+        "business_conflict_rate": {
+            "passes": 0,
+            "fails": 20,
+            "value": 0
+        },
+        "hold_duration": {
+            "max": 33.5223,
+            "avg": 26.84068,
+            "min": 19.3161,
+            "med": 27.4074,
+            "p(50)": 27.4074,
+            "p(95)": 33.5223,
+            "p(99)": 33.5223
+        },
+        "business_success": {
+            "count": 40,
+            "rate": 30.059114254092094
+        },
+        "checks": {
+            "passes": 60,
+            "fails": 0,
+            "value": 1
+        },
+        "pay_duration": {
+            "p(95)": 34.4044,
+            "p(99)": 34.4044,
+            "max": 34.4044,
+            "avg": 30.869385,
+            "min": 24.4692,
+            "med": 31.308149999999998,
+            "p(50)": 31.308149999999998
+        },
+        "http_req_duration{expected_response:true}": {
+            "min": 1.5087,
+            "med": 30.93715,
+            "p(50)": 30.93715,
+            "p(95)": 60.646114999999995,
+            "p(99)": 62.128352,
+            "max": 62.2004,
+            "avg": 30.03590500000002
+        },
+        "http_req_blocked": {
+            "min": 0,
+            "med": 0,
+            "p(50)": 0,
+            "p(95)": 1.3311,
+            "p(99)": 3.516422999999935,
+            "max": 11.7374,
+            "avg": 0.31210125
+        },
+        "http_req_connecting": {
+            "med": 0,
+            "p(50)": 0,
+            "p(95)": 1.3311,
+            "p(99)": 1.3311,
+            "max": 1.3311,
+            "avg": 0.177865,
+            "min": 0
+        },
+        "http_req_waiting": {
+            "p(95)": 60.646114999999995,
+            "p(99)": 61.783404,
+            "max": 62.1092,
+            "avg": 29.529963750000018,
+            "min": 1.5087,
+            "med": 30.3191,
+            "p(50)": 30.3191
+        },
+        "http_req_duration": {
+            "p(95)": 60.646114999999995,
+            "p(99)": 62.128352,
+            "max": 62.2004,
+            "avg": 30.03590500000002,
+            "min": 1.5087,
+            "med": 30.93715,
+            "p(50)": 30.93715
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 80,
+            "value": 0
+        },
+        "http_reqs": {
+            "count": 80,
+            "rate": 60.11822850818419
+        },
+        "technical_failure_rate": {
+            "passes": 0,
+            "fails": 40,
+            "value": 0
+        },
+        "success_duration": {
+            "max": 34.4044,
+            "avg": 28.855032499999993,
+            "min": 19.3161,
+            "med": 30.93715,
+            "p(50)": 30.93715,
+            "p(95)": 34.236250000000005,
+            "p(99)": 34.4044
+        },
+        "iterations": {
+            "count": 20,
+            "rate": 15.029557127046047
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "max": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "p(50)": 0
+        },
+        "data_received": {
+            "count": 39027,
+            "rate": 29327.926299861305
+        },
+        "iteration_duration": {
+            "p(99)": 68.253,
+            "max": 68.253,
+            "avg": 59.89788000000001,
+            "min": 52.3465,
+            "med": 59.4204,
+            "p(50)": 59.4204,
+            "p(95)": 68.253
+        },
+        "http_req_receiving": {
+            "min": 0,
+            "med": 0,
+            "p(50)": 0,
+            "p(95)": 1.1209399999999952,
+            "p(99)": 2.911807999999997,
+            "max": 3.2711,
+            "avg": 0.34742124999999996
+        },
+        "http_req_sending": {
+            "med": 0,
+            "p(50)": 0,
+            "p(95)": 1.4708,
+            "p(99)": 1.6603959999999955,
+            "max": 2.2431,
+            "avg": 0.15852000000000002,
+            "min": 0
+        },
+        "vus_max": {
+            "value": 20,
+            "min": 20,
+            "max": 20
+        },
+        "data_sent": {
+            "count": 28209,
+            "rate": 21198.4388498421
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 0
+        }
+    }
+}

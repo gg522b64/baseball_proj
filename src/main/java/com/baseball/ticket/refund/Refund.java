@@ -68,4 +68,15 @@ public class Refund {
     public Instant getCompletedAt() {
         return completedAt;
     }
+
+    public void complete(Instant completedAt) {
+        if (this.status == RefundStatus.COMPLETED) {
+            return;
+        }
+        if (this.status != RefundStatus.REQUESTED) {
+            throw new IllegalStateException("Only REQUESTED refunds can be completed");
+        }
+        this.status = RefundStatus.COMPLETED;
+        this.completedAt = completedAt;
+    }
 }

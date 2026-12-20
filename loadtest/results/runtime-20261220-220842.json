@@ -1,0 +1,61 @@
+﻿{
+    "collectedAt":  "2026-12-20T22:08:39.9313069+09:00",
+    "hikariActive":  {
+                         "statistic":  "VALUE",
+                         "value":  10.0
+                     },
+    "hikariIdle":  {
+                       "statistic":  "VALUE",
+                       "value":  0.0
+                   },
+    "hikariPending":  {
+                          "statistic":  "VALUE",
+                          "value":  26.0
+                      },
+    "hikariMax":  {
+                      "statistic":  "VALUE",
+                      "value":  10.0
+                  },
+    "jvmMemoryUsed":  {
+                          "statistic":  "VALUE",
+                          "value":  254638440
+                      },
+    "jvmGcPause":  [
+                       {
+                           "statistic":  "COUNT",
+                           "value":  494.0
+                       },
+                       {
+                           "statistic":  "TOTAL_TIME",
+                           "value":  1.259
+                       },
+                       {
+                           "statistic":  "MAX",
+                           "value":  0.009
+                       }
+                   ],
+    "processCpu":  {
+                       "statistic":  "VALUE",
+                       "value":  0.19409428483212257
+                   },
+    "pgActivity":  [
+                       " state  | count ",
+                       "--------+-------",
+                       " active |     1",
+                       " idle   |    10",
+                       "(2 rows)",
+                       ""
+                   ],
+    "pgLocks":  [
+                    "      mode       | count ",
+                    "-----------------+-------",
+                    " AccessShareLock |     1",
+                    "(1 row)",
+                    ""
+                ],
+    "dockerStats":  [
+                        "ticket-load-postgres 0.00% 105.5MiB / 7.559GiB",
+                        "ticket-load-redis 0.18% 4.879MiB / 7.559GiB",
+                        "ticket-load-kafka 1.90% 394.3MiB / 7.559GiB"
+                    ]
+}

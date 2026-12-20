@@ -49,5 +49,6 @@ public final class IntegrationTestContainers {
         registry.add("spring.kafka.bootstrap-servers", kafka::getBootstrapServers);
         registry.add("spring.jpa.hibernate.ddl-auto", () -> "validate");
         registry.add("spring.flyway.enabled", () -> "true");
+        registry.add("app.kafka.consumer-enabled", () -> "false");
     }
 }

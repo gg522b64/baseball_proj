@@ -1,0 +1,531 @@
+﻿[
+    {
+        "at":  "2026-12-20T22:07:24.0087399+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3"
+    },
+    {
+        "at":  "2026-12-20T22:07:24.6718617+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:25.3363686+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  1.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  9.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "2"
+    },
+    {
+        "at":  "2026-12-20T22:07:25.9956742+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  1.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  9.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "2"
+    },
+    {
+        "at":  "2026-12-20T22:07:26.6623041+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:27.3259791+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:27.9924032+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  0.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  10.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:28.6545398+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  0.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  10.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:29.3302718+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3"
+    },
+    {
+        "at":  "2026-12-20T22:07:29.9971809+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3"
+    },
+    {
+        "at":  "2026-12-20T22:07:30.6743921+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:31.8970294+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  2.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  0.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  8.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6"
+    },
+    {
+        "at":  "2026-12-20T22:07:33.1796617+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  9.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  34.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  1.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6"
+    },
+    {
+        "at":  "2026-12-20T22:07:34.6728311+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  9.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  36.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  1.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "8"
+    },
+    {
+        "at":  "2026-12-20T22:07:36.0392754+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  32.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "5"
+    },
+    {
+        "at":  "2026-12-20T22:07:37.4278197+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  30.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3"
+    },
+    {
+        "at":  "2026-12-20T22:07:38.8327214+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  33.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6"
+    },
+    {
+        "at":  "2026-12-20T22:07:40.2403153+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  33.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "4"
+    },
+    {
+        "at":  "2026-12-20T22:07:41.5008666+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  29.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6"
+    },
+    {
+        "at":  "2026-12-20T22:07:42.6244270+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  32.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1"
+    },
+    {
+        "at":  "2026-12-20T22:07:43.7967092+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  32.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "4"
+    },
+    {
+        "at":  "2026-12-20T22:07:44.9941807+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  39.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6"
+    },
+    {
+        "at":  "2026-12-20T22:07:46.4345726+09:00",
+        "hikariActive":  [
+                             {
+                                 "statistic":  "VALUE",
+                                 "value":  10.0
+                             }
+                         ],
+        "hikariPending":  [
+                              {
+                                  "statistic":  "VALUE",
+                                  "value":  32.0
+                              }
+                          ],
+        "hikariIdle":  [
+                           {
+                               "statistic":  "VALUE",
+                               "value":  0.0
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6"
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "hikariActive":  0,
+        "hikariPending":  0,
+        "lockWait":  0,
+        "pgActive":  1,
+        "pgCpu":  "70.82%"
+    },
+    {
+        "hikariActive":  2,
+        "hikariPending":  0,
+        "lockWait":  0,
+        "pgActive":  1,
+        "pgCpu":  "74.14%"
+    },
+    {
+        "hikariActive":  2,
+        "hikariPending":  0,
+        "lockWait":  0,
+        "pgActive":  1,
+        "pgCpu":  "79.30%"
+    },
+    {
+        "hikariActive":  0,
+        "hikariPending":  0,
+        "lockWait":  0,
+        "pgActive":  1,
+        "pgCpu":  "73.81%"
+    },
+    {
+        "hikariActive":  2,
+        "hikariPending":  0,
+        "lockWait":  0,
+        "pgActive":  1,
+        "pgCpu":  "466.34%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  87,
+        "lockWait":  0,
+        "pgActive":  4,
+        "pgCpu":  "362.91%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  89,
+        "lockWait":  0,
+        "pgActive":  4,
+        "pgCpu":  "447.37%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  90,
+        "lockWait":  0,
+        "pgActive":  2,
+        "pgCpu":  "405.63%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  86,
+        "lockWait":  0,
+        "pgActive":  7,
+        "pgCpu":  "369.99%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  85,
+        "lockWait":  0,
+        "pgActive":  10,
+        "pgCpu":  "402.88%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  84,
+        "lockWait":  0,
+        "pgActive":  4,
+        "pgCpu":  "387.31%"
+    },
+    {
+        "hikariActive":  10,
+        "hikariPending":  73,
+        "lockWait":  0,
+        "pgActive":  3,
+        "pgCpu":  "0.00%"
+    }
+]

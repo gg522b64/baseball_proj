@@ -121,4 +121,13 @@ public class IdempotencyKey implements Persistable<String> {
     public Instant getExpiresAt() {
         return expiresAt;
     }
+
+    public void complete(Instant completedAt, Instant expiresAt) {
+        if (this.processingStatus != IdempotencyProcessingStatus.PROCESSING) {
+            throw new IllegalStateException("Only PROCESSING keys can complete");
+        }
+        this.processingStatus = IdempotencyProcessingStatus.COMPLETED;
+        this.completedAt = completedAt;
+        this.expiresAt = expiresAt;
+    }
 }

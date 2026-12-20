@@ -1,0 +1,6 @@
+﻿collectedAt=2026-12-21T00:34:11.0870208+09:00
+cpuLoad=47
+freeMemMB=2852
+totalMemMB=15978
+hikariMax=30
+compression=off

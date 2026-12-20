@@ -130,4 +130,20 @@ public class OutboxEvent implements Persistable<UUID> {
     public Instant getPublishedAt() {
         return publishedAt;
     }
+
+    public void markPublished(Instant publishedAt) {
+        if (this.publishStatus != OutboxPublishStatus.PENDING) {
+            throw new IllegalStateException("Only PENDING events can be published");
+        }
+        this.publishStatus = OutboxPublishStatus.PUBLISHED;
+        this.publishedAt = publishedAt;
+    }
+
+    public void recordFailure(Instant nextAttemptAt) {
+        if (this.publishStatus != OutboxPublishStatus.PENDING) {
+            throw new IllegalStateException("Only PENDING events can be retried");
+        }
+        this.attemptCount = this.attemptCount + 1;
+        this.nextAttemptAt = nextAttemptAt;
+    }
 }

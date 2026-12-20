@@ -30,6 +30,27 @@ public interface ReservationRepository extends JpaRepository<Reservation, Long> 
             Collection<ReservationStatus> statuses
     );
 
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("""
+            SELECT r FROM Reservation r
+            WHERE r.userId = :userId AND r.gameId = :gameId AND r.status IN :statuses
+            """)
+    Optional<Reservation> findByUserIdAndGameIdAndStatusInForUpdate(
+            @Param("userId") Long userId,
+            @Param("gameId") Long gameId,
+            @Param("statuses") Collection<ReservationStatus> statuses
+    );
+
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("""
+            SELECT r FROM Reservation r
+            WHERE r.gameSeatId = :gameSeatId AND r.status IN :statuses
+            """)
+    Optional<Reservation> findByGameSeatIdAndStatusInForUpdate(
+            @Param("gameSeatId") Long gameSeatId,
+            @Param("statuses") Collection<ReservationStatus> statuses
+    );
+
     List<Reservation> findAllByStatusAndHoldExpiresAtBeforeOrderByHoldExpiresAtAscIdAsc(
             ReservationStatus status,
             Instant referenceTime,

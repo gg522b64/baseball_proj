@@ -1,0 +1,51 @@
+# Phase 6-1 부하 테스트 전용 프로파일.
+# 개발 DB(ticket@5432)와 SQL 디버그 로그를 사용하지 않는다.
+server:
+  port: 8081
+  compression:
+    enabled: true
+    mime-types: application/json
+    min-response-size: 1024
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/ticket_load
+    username: ticket
+    password: ticket
+    driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      host: localhost
+      port: 6380
+  kafka:
+    bootstrap-servers: localhost:9094
+  jpa:
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+
+logging:
+  level:
+    org.hibernate.SQL: INFO
+    com.baseball.ticket: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    metrics:
+      enabled: true
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:load-test-only-jwt-secret-key-at-least-32-bytes}
+  admin:
+    seed:
+      enabled: true
+      email: load-admin@example.com
+      password: LoadAdmin123!
+  payment:
+    failure-rate: 0.0

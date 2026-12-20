@@ -1,0 +1,5 @@
+﻿ payments | reservation_status | seat_status | confirmed_outbox 
+----------+--------------------+-------------+------------------
+        1 | CONFIRMED          | SOLD        |                1
+(1 row)
+

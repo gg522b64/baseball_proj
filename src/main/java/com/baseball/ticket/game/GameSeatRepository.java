@@ -14,6 +14,10 @@ public interface GameSeatRepository extends JpaRepository<GameSeat, Long> {
 
     Optional<GameSeat> findByGameIdAndSeatId(Long gameId, Long seatId);
 
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("SELECT gs FROM GameSeat gs WHERE gs.gameId = :gameId AND gs.seatId = :seatId")
+    Optional<GameSeat> findByGameIdAndSeatIdForUpdate(@Param("gameId") Long gameId, @Param("seatId") Long seatId);
+
     List<GameSeat> findAllByGameIdAndSectionId(Long gameId, Long sectionId);
 
     long countByGameId(Long gameId);

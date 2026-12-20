@@ -16,6 +16,23 @@ spring:
     locations: classpath:db/migration
   jackson:
     time-zone: Asia/Seoul
+  kafka:
+    consumer:
+      enable-auto-commit: false
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      ack-mode: manual_immediate
+    producer:
+      acks: all
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      properties:
+        enable.idempotence: true
+        max.block.ms: 3000
+        delivery.timeout.ms: 8000
+        request.timeout.ms: 3000
   data:
     redis:
       repositories:
@@ -23,6 +40,10 @@ spring:
 
 server:
   port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json
+    min-response-size: 1024
 
 management:
   endpoints:
@@ -50,3 +71,16 @@ app:
       enabled: ${ADMIN_SEED_ENABLED:false}
       email: ${ADMIN_SEED_EMAIL:}
       password: ${ADMIN_SEED_PASSWORD:}
+  payment:
+    failure-rate: ${PAYMENT_FAILURE_RATE:0.0}
+  kafka:
+    consumer-enabled: true
+    isolation-retry-limit: 3
+  outbox:
+    scheduler-enabled: true
+    batch-size: 50
+    publish-timeout: 5s
+    retry-base-delay: 1s
+    retry-max-delay: 60s
+    reservation-confirmed-topic: ticket.reservation-confirmed
+    refund-requested-topic: ticket.refund-requested

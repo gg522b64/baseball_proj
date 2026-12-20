@@ -30,8 +30,12 @@ public class ConsumedEvent implements Persistable<ConsumedEventId> {
     }
 
     public ConsumedEvent(String consumerName, UUID eventId) {
+        this(consumerName, eventId, Instant.now());
+    }
+
+    public ConsumedEvent(String consumerName, UUID eventId, Instant processedAt) {
         this.id = new ConsumedEventId(consumerName, eventId);
-        this.processedAt = Instant.now();
+        this.processedAt = processedAt;
     }
 
     @Override

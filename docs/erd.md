@@ -84,6 +84,7 @@
 |---|---|---|---|
 | `outbox_events` | id(UUID), event_type, aggregate_type, aggregate_id, payload(JSONB), publish_status, attempt_count, next_attempt_at, created_at, published_at | UUID | 재시도; 업무 이벤트 중복 INSERT 방지 UNIQUE 후보 |
 | `consumed_events` | consumer_name, event_id, processed_at | `(consumer_name,event_id)` | Consumer별 한 이벤트 한 번 처리 반영 |
+| `failed_consumer_events` | topic, partition_id, record_offset, consumer_name, event_id, payload, error_type, error_reason, attempt_count, status, first_failed_at, isolated_at, reprocess_status, reprocess_result | id | `UNIQUE(topic, partition_id, record_offset)`. 격리와 업무 완료를 구분. V6 |
 | `notifications` | id, user_id, event_id, message, created_at | id | `UNIQUE(event_id)` 후보, 정렬 `(user_id,created_at DESC,id DESC)` |
 | `idempotency_keys` | idempotency_key, user_id, reservation_id, operation_type, request_hash, processing_status, created_at, completed_at, expires_at | key | 유효 기간 중 **서비스 전역 고유**; 완료일 다음 KST 자정 만료 |
 
@@ -208,6 +209,7 @@ COMMIT;
 | `V3__create_indexes.sql` | 적용·검증 완료 | 활성 예약 부분 UNIQUE 2개 + 조회·만료·Outbox·알림·멱등성 인덱스 |
 | `V4__seed_kbo_teams_and_stadiums.sql` | 적용·검증 완료 | KBO 10개 구단, 경기장 9개·제공 기준 수용 규모(합계 184,278), 구단-홈구장 연결 |
 | `V5__seed_virtual_seats.sql` | 적용·검증 완료 | BO-02 확정 가상 배치: 9개 경기장 × 10구역(`S01~S10`) × 20행(`A~T`) × 50좌석(`1~50`) = 90,000석 |
+| `V6__create_failed_consumer_events.sql` | 적용 | Consumer 실패 이벤트 격리 테이블. `UNIQUE(topic, partition_id, record_offset)` |
 
 ### 5.3 주요 DDL 후보 조각(실행 전 검증 필수)
 

@@ -1,0 +1,1123 @@
+﻿[
+    {
+        "at":  "2026-12-21T00:42:41.9221402+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  2.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  8.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  3643.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.022582317
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.12693394528086807
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  246008824
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  70.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.089
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3",
+        "pgWaitEvents":  [
+                             "CPU:running=3"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:43.4554793+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  2.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  8.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  4222.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.023065107
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.1202364607973792
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  214425760
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  75.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.092
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=1"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:44.2965060+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  2.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  8.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  4532.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.023331702
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.09947813074732605
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  223514720
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  79.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.096
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=1"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:45.1517800+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  2.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  8.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  4858.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.024074798
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.11630723177701233
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  241308816
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  83.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.099
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=1"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:46.0028808+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  2.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  8.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  5180.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.024353206
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.11294140823425844
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  255538320
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  87.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.103
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=1"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:46.8525575+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  0.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  10.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  5500.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.024625702
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.13521760790905982
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  221977896
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  92.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.108
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=3"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:47.6987021+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  0.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  10.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  5827.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.025421509
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.11996964686724036
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  239829328
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  96.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.112
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=2"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:48.6271842+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  2.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  8.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  6146.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.025727707
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.000907199
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.09554116590024594
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  250758928
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  100.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.115
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.003
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "1",
+        "pgWaitEvents":  [
+                             "CPU:running=3"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:49.8916337+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  7.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  3.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  6435.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.031701403
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.2795497230823702
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  356117936
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  111.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.145
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "7",
+        "pgWaitEvents":  [
+                             "CPU:running=2"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:51.0894108+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  4.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  6.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  6710.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.032093409
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.3296185191333616
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  351602312
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  117.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.158
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3",
+        "pgWaitEvents":  [
+                             "CPU:running=2"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:52.4166260+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  5.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  5.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  6985.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.032626014
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.30305827120712836
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  258465728
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  123.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.169
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3",
+        "pgWaitEvents":  [
+                             "CPU:running=5"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:53.6249198+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  7.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  3.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  7264.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.033057005
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.2875207028741652
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  301597328
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  128.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.183
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "2",
+        "pgWaitEvents":  [
+                             "CPU:running=2"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:54.8480371+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  4.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  6.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  7547.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.033408704
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.29308285320755173
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  276527464
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  133.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.194
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "5",
+        "pgWaitEvents":  [
+                             "CPU:running=2"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:56.0606952+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  6.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  4.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  7828.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.033821601
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.28226382129727046
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  400648384
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  137.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.201
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "3",
+        "pgWaitEvents":  [
+                             "CPU:running=4"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:57.2457592+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  6.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  4.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  8092.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.034186196
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.28098709155282414
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  322792712
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  142.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.21
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "6",
+        "pgWaitEvents":  [
+                             "Client:ClientRead=1",
+                             "CPU:running=5"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:58.4327493+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  5.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  5.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  8372.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.034557695
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.3254220760067079
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  258660520
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  147.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.218
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "4",
+        "pgWaitEvents":  [
+                             "CPU:running=8"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:42:59.6872972+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  3.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  7.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  8654.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.034933807
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.27182141856197306
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  390552224
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  151.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.227
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "4",
+        "pgWaitEvents":  [
+                             "CPU:running=2"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:43:01.2529177+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  8.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  2.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  8931.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.035650313
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.22068895005815647
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  317978624
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  156.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.239
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "5",
+        "pgWaitEvents":  [
+                             "CPU:running=1"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:43:02.7274071+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  3.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  7.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  9174.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.036077114
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.21270497357319376
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  383585752
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  160.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.251
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "2",
+        "pgWaitEvents":  [
+                             "CPU:running=4"
+                         ]
+    },
+    {
+        "at":  "2026-12-21T00:43:03.9000754+09:00",
+        "hikariActive":  {
+                             "statistic":  "VALUE",
+                             "value":  1.0
+                         },
+        "hikariPending":  {
+                              "statistic":  "VALUE",
+                              "value":  0.0
+                          },
+        "hikariIdle":  {
+                           "statistic":  "VALUE",
+                           "value":  9.0
+                       },
+        "hikariAcquire":  [
+                              {
+                                  "statistic":  "COUNT",
+                                  "value":  9443.0
+                              },
+                              {
+                                  "statistic":  "TOTAL_TIME",
+                                  "value":  0.0365284
+                              },
+                              {
+                                  "statistic":  "MAX",
+                                  "value":  0.001123799
+                              }
+                          ],
+        "processCpu":  {
+                           "statistic":  "VALUE",
+                           "value":  0.2972277057579833
+                       },
+        "jvmMemoryUsed":  {
+                              "statistic":  "VALUE",
+                              "value":  328336256
+                          },
+        "jvmGcPause":  [
+                           {
+                               "statistic":  "COUNT",
+                               "value":  165.0
+                           },
+                           {
+                               "statistic":  "TOTAL_TIME",
+                               "value":  0.264
+                           },
+                           {
+                               "statistic":  "MAX",
+                               "value":  0.006
+                           }
+                       ],
+        "pgLockWaiting":  "0",
+        "pgActive":  "4",
+        "pgWaitEvents":  [
+                             "CPU:running=1"
+                         ]
+    }
+]

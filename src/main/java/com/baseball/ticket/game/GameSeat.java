@@ -73,4 +73,16 @@ public class GameSeat {
     public void updateStatus(GameSeatStatus status) {
         this.status = status;
     }
+
+    public void hold() {
+        this.status = GameSeatStatus.HELD;
+    }
+
+    public void release() {
+        this.status = GameSeatStatus.AVAILABLE;
+    }
+
+    public void sell() {
+        this.status = GameSeatStatus.SOLD;
+    }
 }

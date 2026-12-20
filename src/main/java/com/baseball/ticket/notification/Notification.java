@@ -34,10 +34,14 @@ public class Notification {
     }
 
     public Notification(Long userId, UUID eventId, String message) {
+        this(userId, eventId, message, Instant.now());
+    }
+
+    public Notification(Long userId, UUID eventId, String message, Instant createdAt) {
         this.userId = userId;
         this.eventId = eventId;
         this.message = message;
-        this.createdAt = Instant.now();
+        this.createdAt = createdAt;
     }
 
     public Long getId() {

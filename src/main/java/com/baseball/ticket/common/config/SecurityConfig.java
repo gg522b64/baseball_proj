@@ -11,6 +11,7 @@ import com.baseball.ticket.auth.AdminSeedProperties;
 import com.baseball.ticket.auth.JwtAuthenticationFilter;
 import com.baseball.ticket.auth.JwtProperties;
 import com.baseball.ticket.auth.JwtTokenProvider;
+import com.baseball.ticket.payment.PaymentProperties;
 import com.baseball.ticket.common.exception.ErrorCode;
 import com.baseball.ticket.common.exception.ErrorResponse;
 
@@ -35,7 +36,7 @@ import tools.jackson.databind.ObjectMapper;
  * JWT 기반 Stateless 보안 설정.
  */
 @Configuration
-@EnableConfigurationProperties({JwtProperties.class, AdminSeedProperties.class})
+@EnableConfigurationProperties({JwtProperties.class, AdminSeedProperties.class, PaymentProperties.class})
 public class SecurityConfig {
 
     @Bean
@@ -85,6 +86,7 @@ public class SecurityConfig {
                                 "/actuator/info"
                         ).permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/v1/auth/signup", "/api/v1/auth/login").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/games", "/api/v1/games/**").permitAll()
                         .requestMatchers("/api/v1/admin/**").hasRole("ADMIN")
                         .anyRequest().authenticated()
                 )

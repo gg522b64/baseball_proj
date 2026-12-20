@@ -114,4 +114,34 @@ public class Reservation {
     public Instant getCreatedAt() {
         return createdAt;
     }
+
+    public void expire() {
+        if (this.status != ReservationStatus.HELD) {
+            throw new IllegalStateException("Only HELD reservations can expire");
+        }
+        this.status = ReservationStatus.EXPIRED;
+    }
+
+    public void confirm(Instant confirmedAt) {
+        if (this.status != ReservationStatus.HELD) {
+            throw new IllegalStateException("Only HELD reservations can be confirmed");
+        }
+        this.status = ReservationStatus.CONFIRMED;
+        this.confirmedAt = confirmedAt;
+    }
+
+    public void failPayment() {
+        if (this.status != ReservationStatus.HELD) {
+            throw new IllegalStateException("Only HELD reservations can fail payment");
+        }
+        this.status = ReservationStatus.PAYMENT_FAILED;
+    }
+
+    public void cancel(Instant cancelledAt) {
+        if (this.status != ReservationStatus.CONFIRMED) {
+            throw new IllegalStateException("Only CONFIRMED reservations can be cancelled");
+        }
+        this.status = ReservationStatus.CANCELLED;
+        this.cancelledAt = cancelledAt;
+    }
 }

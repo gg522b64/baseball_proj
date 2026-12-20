@@ -1,0 +1,5 @@
+﻿ active_reservations | game_seat_status 
+---------------------+------------------
+                   1 | HELD
+(1 row)
+

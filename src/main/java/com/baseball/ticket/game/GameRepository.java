@@ -12,4 +12,6 @@ public interface GameRepository extends JpaRepository<Game, Long> {
     boolean existsByStadiumIdAndStartsAt(Long stadiumId, Instant startsAt);
 
     List<Game> findAllByStadiumIdAndSalesStartsAtAfter(Long stadiumId, Instant validatedAt);
+
+    List<Game> findAllByOrderByStartsAtAscIdAsc();
 }
