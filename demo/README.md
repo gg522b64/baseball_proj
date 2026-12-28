@@ -36,9 +36,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File demo\scripts\prepare-demo.ps
 
 준비 결과:
 
-- 잠실 판매 중 경기 1건, 전 구역 판매 좌석
+- 사직 판매 중 경기 2건, 전 구역 판매 좌석
+  - 롯데 자이언츠 vs 삼성 라이온즈 (실행일 + 3일 18:30)
+  - 롯데 자이언츠 vs KIA 타이거즈 (실행일 + 4일 18:30)
 - 데모 사용자 `demo-user-001@example.com`, `demo-user-002@example.com`
 - 각 사용자 테스트 카드 1장
+
+`prepare-demo.ps1`을 다시 실행하면 기존 데모 경기와 예약·결제·알림을 비운 뒤 Fixture를 다시 넣는다.
 
 비밀번호는 환경변수 `DEMO_USER_PASSWORD`로 바꿀 수 있다.  
 관리자 계정은 demo 프로파일 시드를 사용한다.
@@ -70,4 +74,4 @@ export default defineConfig({
 ```
 
 시연 앱을 개발 프로파일 8080에 붙이려면 프록시 대상만 바꾸면 된다.  
-판매 중 경기 Fixture는 데모 DB에서만 준비한다.
+판매 중 경기 Fixture는 데모 DB에서만 준비한다. 홈팀은 롯데 자이언츠, 상대는 삼성 라이온즈와 KIA 타이거즈다.

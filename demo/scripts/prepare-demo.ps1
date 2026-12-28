@@ -1,4 +1,5 @@
 ﻿# 데모 DB에 판매 중 경기와 판매 좌석을 넣고, API로 데모 사용자·테스트 카드를 준비한다.
+# 다시 실행하면 기존 데모 경기와 예약·결제·알림을 비운 뒤 Fixture를 다시 넣는다.
 # 개발 DB ticket 과 부하 DB ticket_load 는 변경하지 않는다.
 $ErrorActionPreference = "Stop"
 $OutputEncoding = [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new()
@@ -24,6 +25,9 @@ function Invoke-DemoSqlFile {
     return $output
 }
 
+# 이전 Fixture 경기와 예약을 교체한다. 시드 구단·좌석, 데모 사용자·카드는 유지한다.
+Invoke-DemoSqlFile -Path "$root\demo\sql\reset-business.sql" | Out-Null
+Invoke-DemoSqlFile -Path "$root\demo\sql\clear-fixture-games.sql" | Out-Null
 Invoke-DemoSqlFile -Path "$root\demo\sql\fixture-onsale-game.sql" | Out-Null
 
 $baseUrl = if ($env:DEMO_BASE_URL) { $env:DEMO_BASE_URL } else { "http://localhost:8082" }
