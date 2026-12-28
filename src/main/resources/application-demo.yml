@@ -1,0 +1,42 @@
+# React 시연 전용 프로파일.
+# 개발 DB(ticket@5432)와 부하 DB(ticket_load@5433)를 사용하지 않는다.
+server:
+  port: 8082
+  compression:
+    enabled: true
+    mime-types: application/json
+    min-response-size: 1024
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/ticket_demo
+    username: ticket
+    password: ticket
+    driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      host: localhost
+      port: 6381
+  kafka:
+    bootstrap-servers: localhost:9096
+  jpa:
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+
+logging:
+  level:
+    org.hibernate.SQL: INFO
+    com.baseball.ticket: INFO
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:demo-only-jwt-secret-key-at-least-32-bytes}
+  admin:
+    seed:
+      enabled: true
+      email: ${DEMO_ADMIN_EMAIL:demo-admin@example.com}
+      password: ${DEMO_ADMIN_PASSWORD:DemoAdmin123!}
+  payment:
+    failure-rate: 0.0
