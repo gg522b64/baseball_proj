@@ -3,7 +3,6 @@
 KBO 야구 티켓 예매 포트폴리오입니다.  
 Spring Boot 모듈러 모놀리스 백엔드와 React 시연 화면으로, 좌석 선점 경쟁·결제 멱등성·Transactional Outbox·Kafka 비동기 처리를 PostgreSQL 트랜잭션으로 다룹니다.
 
-결제는 외부 PG가 아니라 애플리케이션 내부 Mock 처리입니다. 실제 운영 서비스가 아닙니다.
 
 ## 화면
 
@@ -271,4 +270,4 @@ npm run build
 - [x] Phase 5 — Outbox / Kafka / 환불 / 알림
 - [x] Phase 6 — 부하 테스트 / 문서화 (6-1 Baseline, 6-2 좌석 조회 개선)
 - [x] React 시연 화면 — 홈, 배치도, 좌석 선택, 결제, 내 예매, 알림
-- [ ] MCP 서버 — 요구사항에만 있고 구현하지 않음
+- [ ] MCP 서버 
